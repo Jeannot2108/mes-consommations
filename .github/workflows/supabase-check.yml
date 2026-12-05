@@ -22,4 +22,4 @@ jobs:
             --retry 2 \
             --max-time 30 \
             -H "apikey: $SUPABASE_KEY" \
-            "$SUPABASE_URL/auth/v1/health"
+            "$SUPABASE_URL/rest/v1/app_keepalive?select=id&limit=1"
